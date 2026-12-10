@@ -3,9 +3,13 @@
 A 3D escape game built from scratch in **C++ and OpenGL (GLUT)**. Find the keys, survive the traps and get out of the lost temple, across two levels, in first or third person.
 
 > Course project for DMET502 Computer Graphics, German University in Cairo.
+> Team: [add teammates' names, or remove this line if it was solo work]
 
-![Gameplay](screenshots/gameplay.png)
-<!-- Add a screenshot of the game at screenshots/gameplay.png -->
+| Level 1: Jungle Ruins | Rolling boulder and collapsing bridge |
+|---|---|
+| ![Jungle ruins](screenshots/level1_jungle_ruins.png) | ![Boulder and bridge](screenshots/level1_boulder_bridge.png) |
+| **Level 2: Temple Interior** | **Escape: keys on the altars** |
+| ![Temple with lava pit](screenshots/level2_temple_lava.png) | ![Escaped](screenshots/level2_escape.png) |
 
 ## Gameplay
 
