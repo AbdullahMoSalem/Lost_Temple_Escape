@@ -1858,12 +1858,15 @@ void renderScene()
     else
         drawLevel2();
 
-    // Draw player cube
-    glPushMatrix();
-    glTranslatef(player.position.x, player.position.y + 1.0f, player.position.z);
-    glColor3f(1.0f, 0.8f, 0.2f);
-    glutSolidCube(1.0);
-    glPopMatrix();
+    // Draw player cube (third person only: in first person the camera is inside it)
+    if (currentCamera == THIRD_PERSON)
+    {
+        glPushMatrix();
+        glTranslatef(player.position.x, player.position.y + 1.0f, player.position.z);
+        glColor3f(1.0f, 0.8f, 0.2f);
+        glutSolidCube(1.0);
+        glPopMatrix();
+    }
 
     drawHUD();
 
