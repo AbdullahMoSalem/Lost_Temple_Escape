@@ -1,0 +1,13 @@
+# Compiled game
+project
+lost_temple_escape
+*.o
+*.exe
+
+# Editor settings
+.vscode/
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
